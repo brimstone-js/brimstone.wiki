@@ -1,9 +1,9 @@
 ## NPM
 
-Install the `brimstone` package via NPM
+Install the `@brimstone/react` package via NPM
 
 ```sh
-npm install --save brimstone
+npm install --save @brimstone/react
 ```
 
 ## UMD (Global)

@@ -1,1 +1,1 @@
-Welcome to the brimstone wiki!
+Welcome to the Brimstone wiki!

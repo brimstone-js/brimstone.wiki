@@ -1,6 +1,4 @@
-## Installation
-
-### NPM
+## NPM
 
 Install the `brimstone` package via NPM
 
@@ -8,7 +6,7 @@ Install the `brimstone` package via NPM
 npm install --save brimstone
 ```
 
-### UMD (Global)
+## UMD (Global)
 
 Add the CDN script to the `body` section of your HTML file
 
